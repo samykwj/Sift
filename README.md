@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="paner.png" width="100%" alt="Sift Banner">
+</p>
+
+
 # Sift
 
 > **Status:** Experimental first test build (`v3.0.0-beta1`).
